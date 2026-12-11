@@ -1,12 +1,12 @@
 ---
-title: DENIS VILLENEUVE, „PROFUNDE DEZAMĂGIT” DE DECIZIA DISNEY
+title: DENIS VILLENEUVE, „PROFUND DEZAMĂGIT” DE DECIZIA DISNEY
 pubDate: 2026-11-28T09:57:00
 description: 'Dune: Part Three și Avengers: Doomsday, față în față pe 18 decembrie'
 tags: []
 image: /public/images/2038602752.webp
 ---
 
-**DENIS VILLENEUVE SPUNE CĂ A FOST „PROFUNDE DEZAMĂGIT” CÂND DISNEY A MUTAT _AVENGERS: DOOMSDAY_ PE ACEEAȘI DATĂ CU _DUNE: PART THREE_: Duelul de box office din 18 decembrie prinde tot mai mult contur! 🎬⚔️**
+**DENIS VILLENEUVE SPUNE CĂ A FOST „PROFUND DEZAMĂGIT” CÂND DISNEY A MUTAT _AVENGERS: DOOMSDAY_ PE ACEEAȘI DATĂ CU _DUNE: PART THREE_: Duelul de box office din 18 decembrie prinde tot mai mult contur! 🎬⚔️**
 
 După ce _Avengers: Doomsday_ a fost amânat de la 1 mai 2026 pentru **18 decembrie 2026** – dată pe care _Dune: Part Three_ o rezervase deja –, regizorul **Denis Villeneuve** a vorbit deschis într-un interviu pentru _Time_ (relatat de _IGN_) despre această suprapunere neașteptată.
 
