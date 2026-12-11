@@ -1,21 +1,26 @@
 {
-  "name": "astro-wellness",
+  "name": "abstract-cooler-theme",
   "type": "module",
   "version": "0.0.1",
-  "description": "Modern dark/light gym template built with Astro and Bulma. Multi-page site with blog, services, pricing, testimonials, SEO and accessibility baked in.",
+  "description": "Abstract Cooler — hub de gaming, cinema și tech: știri, recenzii și meme-uri. Site Astro publicat pe abstractcooler.ro.",
   "license": "MIT",
-  "author": "Domenico Tenace",
+  "author": "Abstract Cooler",
+  "homepage": "https://www.abstractcooler.ro",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AbstractCooler/abstract-cooler-theme.git"
+  },
   "keywords": [
+    "abstract-cooler",
+    "gaming",
+    "cinema",
+    "tech",
     "astro",
-    "astro-template",
-    "bulma",
-    "gym",
-    "template",
-    "typescript",
-    "ssg"
+    "blog"
   ],
+  "packageManager": "pnpm@10.15.1",
   "engines": {
-    "node": ">=22.22.0"
+    "node": "24.x"
   },
   "scripts": {
     "dev": "astro dev --force",
