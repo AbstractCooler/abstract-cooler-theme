@@ -1,12 +1,12 @@
 ---
-title: 'COLABORARE LENDARA ÎN NBA: Cactus Jack, Nike și GTA VI unesc forețele pentru noul echipament „Vice City” al celor de la Miami Heat!'
+title: 'COLABORARE LEGENDARĂ ÎN NBA: Cactus Jack, Nike și GTA VI unesc forțele pentru noul echipament „Vice City” al celor de la Miami Heat!'
 pubDate: 2026-11-11T13:57:00
 description: 'GAMINGUL ÎNTÂLNEȘTE NBA-UL: Cum arată tricoul bombă realizat de Travis Scott și Rockstar Games pentru Miami Heat!'
 tags: []
 image: /public/images/jersey-banner-heat-vice-city.jpg
 ---
 
-**COLABORARE LENDARA ÎN NBA: Cactus Jack, Nike și GTA VI unesc forețele pentru noul echipament „Vice City” al celor de la Miami Heat! 🌴🔥**
+**COLABORARE LEGENDARĂ ÎN NBA: Cactus Jack, Nike și GTA VI unesc forțele pentru noul echipament „Vice City” al celor de la Miami Heat! 🌴🔥**
 
 Hype-ul uriaș din jurul lansării _Grand Theft Auto VI_ a dat o lovitură spectaculoasă și în lumea sportului. În plină febră provocată de universul inspirat din Miami, echipa **Miami Heat** a dezvăluit o colaborare absolut șocantă și plină de stil alături de brandul **Cactus Jack** (al lui Travis Scott), **Nike** și gigantul gamingului **Rockstar Games**.
 
