@@ -13,7 +13,7 @@ export default defineConfig({
   integrations: [
     sitemap(),
     decapCmsOauth({
-      decapCMSSrcUrl: 'https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js',
+      decapCMSSrcUrl: 'https://unpkg.com/@sveltia/cms@5.7.2/dist/sveltia-cms.js',
       adminDisabled: true,
     }),
   ],
