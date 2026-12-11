@@ -18,3 +18,6 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm check
       - run: pnpm build
+        env:
+          OAUTH_GITHUB_CLIENT_ID: ci-dummy
+          OAUTH_GITHUB_CLIENT_SECRET: ci-dummy
