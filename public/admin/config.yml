@@ -25,7 +25,7 @@ slug:
   sanitize_replacement: "-"
 
 # Logo afisat pe ecranul de login din /admin
-logo_url: https://abstract-cooler-theme.vercel.app/logo.png
+logo_url: https://www.abstractcooler.ro/logo.png
 
 collections:
   # ========================================================================
@@ -37,6 +37,8 @@ collections:
     label: "Articole Blog"
     folder: "src/content/blog"
     create: true
+    summary: "{{title}}"
+    sortable_fields: ["pubDate", "title"]
     fields:
       - {label: "Titlu", name: "title", widget: "string"}
       - {label: "Data publicării", name: "pubDate", widget: "datetime"}
@@ -48,6 +50,7 @@ collections:
         default: []
         field: {label: "Etichetă", name: "tag", widget: "string"}
       - {label: "Imagine principală", name: "image", widget: "image", required: false}
+      - {label: "Draft (nu apare pe site)", name: "draft", widget: "boolean", required: false, default: false}
       - {label: "Conținut", name: "body", widget: "markdown"}
 
   # ========================================================================
