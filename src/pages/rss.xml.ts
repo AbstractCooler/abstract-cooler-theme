@@ -4,7 +4,7 @@ import { getCollection } from 'astro:content';
 import { site } from '../data/site';
 
 export async function GET(context: APIContext) {
-  const posts = await getCollection('blog');
+  const posts = await getCollection('blog', ({ data }) => !data.draft);
 
   return rss({
     title: `${site.name} Blog`,
