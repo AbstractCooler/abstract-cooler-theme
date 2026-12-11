@@ -1,5 +1,5 @@
 ---
-title: 'ONIMUSHA: WAY OF THE SWORD A TRECUT DE 2 MILIOANE DE VÂNZĂRI:'
+title: 'ONIMUSHA: WAY OF THE SWORD A TRECUT DE 2 MILIOANE DE VÂNZĂRI'
 pubDate: 2026-12-10T22:56:00
 description: 'ONIMUSHA: WAY OF THE SWORD A DEPĂȘIT 2 MILIOANE DE EXEMPLARE VÂNDUTE: Capcom confirmă succesul unei reveniri îndelung așteptate'
 tags: []
