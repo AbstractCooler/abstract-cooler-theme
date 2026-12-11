@@ -17,6 +17,7 @@ const blog = defineCollection({
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
     tags: z.array(z.string()).default([]),
+    draft: z.boolean().default(false),
     // Optional poster/cover image, e.g. /images/poster.png (set from /admin > Articole Blog).
     // Vercel serves the contents of /public from the site root, so a leading
     // "/public" (or "public/") is removed: "/public/images/x.png" -> "/images/x.png".
