@@ -1,5 +1,5 @@
 ---
-title: 'BOMBĂ LA HOLLYWOOD: ROBERT PATTINSON ESTE NOUUL JAMES BOND! A FOST ANUNȚAT OFICIAL CA AL OPTULEA 007!'
+title: 'BOMBĂ LA HOLLYWOOD: ROBERT PATTINSON ESTE NOUL JAMES BOND! A FOST ANUNȚAT OFICIAL CA AL OPTULEA 007!'
 pubDate: 2026-11-17T18:10:00
 description: 'DE LA BATMAN LA 007: Robert Pattinson preia celebrul rol al lui James Bond sub direcția lui Denis Villeneuve'
 tags: []
