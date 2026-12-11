@@ -39,7 +39,7 @@
     "bulma": "^1.0.4"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.11",
+    "@astrojs/check": "^0.9.12",
     "sass": "^1.106.0",
     "typescript": "^6.0.3"
   }
