@@ -17,6 +17,9 @@ importers:
       '@astrojs/vercel':
         specifier: ^11.0.16
         version: 11.0.16(astro@7.4.1(@types/node@24.19.2)(@vercel/functions@3.10.4)(sass@1.106.0)(yaml@2.9.1))
+      '@vercel/analytics':
+        specifier: ^2.0.1
+        version: 2.0.1
       astro:
         specifier: ^7.4.1
         version: 7.4.1(@types/node@24.19.2)(@vercel/functions@3.10.4)(sass@1.106.0)(yaml@2.9.1)
