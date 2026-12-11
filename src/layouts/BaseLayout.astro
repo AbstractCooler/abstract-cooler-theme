@@ -1,4 +1,5 @@
 ---
+import Analytics from '@vercel/analytics/astro';
 import { ClientRouter } from 'astro:transitions';
 import Footer from '../components/Footer.astro';
 import NavBar from '../components/NavBar.astro';
@@ -12,6 +13,8 @@ interface Props {
   ogType?: string;
   /** JSON-LD structured data (e.g. HealthClub, BlogPosting). Serialized as-is. */
   schema?: Record<string, unknown>;
+  /** Share image for Facebook/Instagram/WhatsApp previews, e.g. /images/poza.png. Default: /og-image.png. */
+  image?: string;
 }
 
 const {
@@ -19,10 +22,13 @@ const {
   description = site.description,
   ogType = 'website',
   schema,
+  image,
 } = Astro.props;
 
 const pageTitle = title === site.name ? title : `${title} · ${site.name}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+// Imaginea din previzualizarea linkului: poza articolului daca exista, altfel imaginea generala a site-ului.
+const ogImage = new URL(image || '/og-image.png', Astro.site);
 const fontUrl =
   'https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap';
 ---
@@ -70,11 +76,11 @@ const fontUrl =
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={new URL('/og-image.png', Astro.site)} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image" content={ogImage} />
+    {!image && <meta property="og:image:width" content="1200" />}
+    {!image && <meta property="og:image:height" content="630" />}
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content={new URL('/og-image.png', Astro.site)} />
+    <meta name="twitter:image" content={ogImage} />
 
     <!-- RSS feed for the blog -->
     <link
@@ -89,6 +95,8 @@ const fontUrl =
     <title>{pageTitle}</title>
 
     <ClientRouter />
+    {/* Statistici de vizualizare Vercel (Analytics). Vezi datele in Vercel > proiect > Analytics. */}
+    <Analytics />
 
     {
       schema && (
