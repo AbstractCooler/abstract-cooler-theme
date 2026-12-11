@@ -10,7 +10,7 @@ import blog from '../data/content/blog.json';
 // campul "Pagina principala - cate articole apar". Daca lipseste, se folosesc 12.
 const latestCount = Number((blog as { latestCount?: number }).latestCount) || 12;
 
-const posts = (await getCollection('blog'))
+const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
   .slice(0, latestCount);
 ---
